@@ -1,0 +1,15 @@
+com/booksystem/backend/controller/AuthController$LoginRequest.class
+com/booksystem/backend/BackendApplication.class
+com/booksystem/backend/entity/Book.class
+com/booksystem/backend/security/CustomUserDetailsService.class
+com/booksystem/backend/security/JwtRequestFilter.class
+com/booksystem/backend/util/JwtUtil.class
+com/booksystem/backend/service/BookService.class
+com/booksystem/backend/config/SecurityConfig.class
+com/booksystem/backend/mapper/UserMapper.class
+com/booksystem/backend/controller/BookController.class
+com/booksystem/backend/mapper/BookMapper.class
+com/booksystem/backend/util/Result.class
+com/booksystem/backend/security/CustomUserDetails.class
+com/booksystem/backend/entity/User.class
+com/booksystem/backend/controller/AuthController.class

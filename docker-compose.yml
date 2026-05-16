@@ -1,0 +1,44 @@
+name: book-system-final
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: book_system
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./backend/src/main/resources/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    healthcheck:
+      test: ["CMD", "mysqladmin" ,"ping", "-h", "localhost"]
+      timeout: 20s
+      retries: 10
+    ports:
+      - "13606:3306"
+    networks:
+      - book-network
+
+  backend:
+    build: ./backend
+    ports:
+      - "12755:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - book-network
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "32755:80"
+    depends_on:
+      - backend
+    networks:
+      - book-network
+
+networks:
+  book-network:
+    driver: bridge
+
+volumes:
+  db_data:

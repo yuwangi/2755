@@ -1,0 +1,14 @@
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/service/BookService.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/BackendApplication.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/controller/AuthController.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/security/CustomUserDetails.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/controller/BookController.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/util/Result.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/util/JwtUtil.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/entity/User.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/config/SecurityConfig.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/mapper/UserMapper.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/security/JwtRequestFilter.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/security/CustomUserDetailsService.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/entity/Book.java
+/Users/yuwangi/Documents/www/test/longmao/2755/backend/src/main/java/com/booksystem/backend/mapper/BookMapper.java
